@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="14460.31" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina5_5" orientation="portrait">
+        <adaptation id="fullscreen"/>
+    </device>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14460.20"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Caveat-Bold.ttf">
+            <string>Caveat-Bold</string>
+        </array>
+    </customFonts>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="Magic_Radio" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="736"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="oNC-NX-GJZ">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="736"/>
+                                <color key="backgroundColor" red="0.78431372549019607" green="0.47843137254901957" blue="0.68627450980392157" alpha="1" colorSpace="calibratedRGB"/>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="WyM-pC-apm">
+                                <rect key="frame" x="191.66666666666666" y="682" width="30" height="34"/>
+                                <connections>
+                                    <action selector="onPlayPauseClicked:" destination="BYZ-38-t0r" eventType="touchUpInside" id="zS1-Fi-zen"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ewy-CI-hwa">
+                                <rect key="frame" x="10" y="584" width="394" height="80"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="80" id="xBw-j3-kPe"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Magic Radio" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Nbv-lM-CdI">
+                                <rect key="frame" x="20" y="70" width="374" height="57"/>
+                                <fontDescription key="fontDescription" name="Caveat-Bold" family="Caveat" pointSize="45"/>
+                                <color key="textColor" red="0" green="0.48627450980392156" blue="0.89019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="background_image" translatesAutoresizingMaskIntoConstraints="NO" id="5hD-Rh-h5p">
+                                <rect key="frame" x="102" y="263" width="210" height="210"/>
+                            </imageView>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="spacer-top">
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="spacer-bottom">
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <!-- Background view -->
+                            <constraint firstItem="oNC-NX-GJZ" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="7E8-Na-QmT"/>
+                            <constraint firstItem="oNC-NX-GJZ" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="Oye-7y-qQ5"/>
+                            <constraint firstItem="oNC-NX-GJZ" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" id="gU3-HS-wPn"/>
+                            <constraint firstItem="oNC-NX-GJZ" firstAttribute="bottom" secondItem="8bC-Xf-vdC" secondAttribute="bottom" id="bg-bottom"/>
+                            
+                            <!-- Title constraints -->
+                            <constraint firstItem="Nbv-lM-CdI" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="50" id="9Bb-7G-Ad4"/>
+                            <constraint firstItem="Nbv-lM-CdI" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="iSu-op-yza"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="Nbv-lM-CdI" secondAttribute="trailing" constant="20" id="YQ4-qV-ZBn"/>
+                            
+                            <!-- Logo center -->
+                            <constraint firstItem="5hD-Rh-h5p" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="Wd4-aE-Bqv"/>
+                            
+                            <!-- Text center and constraints -->
+                            <constraint firstItem="ewy-CI-hwa" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="31Y-bJ-xqz"/>
+                            <constraint firstItem="ewy-CI-hwa" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="10" id="6RO-UG-rxT"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="ewy-CI-hwa" secondAttribute="trailing" constant="10" id="gba-J7-LJW"/>
+                            
+                            <!-- Button center and bottom -->
+                            <constraint firstItem="WyM-pC-apm" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="7jc-cT-zQu"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="WyM-pC-apm" secondAttribute="bottom" constant="10" id="C28-ar-k2x"/>
+                            
+                            <!-- FLEXIBLE SPACING - works on all devices -->
+                            <constraint firstItem="5hD-Rh-h5p" firstAttribute="top" relation="greaterThanOrEqual" secondItem="Nbv-lM-CdI" secondAttribute="bottom" constant="20" id="title-to-logo"/>
+
+
+                            
+                            <!-- LOGO ALWAYS IN CENTER -->
+                            <constraint firstItem="5hD-Rh-h5p" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="logo-center"/>
+                            
+                            <!-- TEXT TRULY CENTERED BETWEEN LOGO BOTTOM AND BUTTON TOP -->
+                            <!-- Perfect centering with equal spacers -->
+                            <constraint firstItem="spacer-top" firstAttribute="top" secondItem="5hD-Rh-h5p" secondAttribute="bottom" id="spacer-top-start"/>
+                            <constraint firstItem="ewy-CI-hwa" firstAttribute="top" secondItem="spacer-top" secondAttribute="bottom" id="text-after-top-spacer"/>
+                            <constraint firstItem="spacer-bottom" firstAttribute="top" secondItem="ewy-CI-hwa" secondAttribute="bottom" id="spacer-bottom-start"/>
+                            <constraint firstItem="WyM-pC-apm" firstAttribute="top" secondItem="spacer-bottom" secondAttribute="bottom" id="button-after-bottom-spacer"/>
+                            <constraint firstItem="spacer-top" firstAttribute="height" secondItem="spacer-bottom" secondAttribute="height" id="equal-spacer-heights"/>
+                            <constraint firstItem="spacer-top" firstAttribute="width" constant="0" id="spacer-top-width"/>
+                            <constraint firstItem="spacer-bottom" firstAttribute="width" constant="0" id="spacer-bottom-width"/>
+                        </constraints>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                    </view>
+                    <connections>
+                        <outlet property="currentTitle" destination="ewy-CI-hwa" id="Jyp-dz-0mM"/>
+                        <outlet property="playPauseButton" destination="WyM-pC-apm" id="f5V-Vp-OHD"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="52.173913043478265" y="52.989130434782609"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="background_image" width="210" height="210"/>
+    </resources>
+</document>
